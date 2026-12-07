@@ -1,0 +1,29 @@
+# Python virtual environments & caches
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Runtime SQLite classroom logs (never commit live/test student logs)
+backend/data/
+*.db-wal
+*.db-shm
+
+# Large local LLM weights (GGUF files exceed GitHub's 100 MB limit)
+models/
+
+# Large external binaries & source textbook PDFs
+tools/
+textbooks/
+
+# Large Stage 1 raw OCR dumps & test page PNGs
+data/ocr/
+data/class6_part1_pages/
+data/*.png
+class6_part1.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

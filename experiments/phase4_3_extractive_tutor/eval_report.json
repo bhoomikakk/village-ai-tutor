@@ -1,0 +1,1419 @@
+{
+  "total_questions": 19,
+  "positive_questions": 15,
+  "negative_questions": 4,
+  "summary_metrics": {
+    "in_scope_found_rate": 1.0,
+    "citation_accuracy": 1.0,
+    "verbatim_grounding_rate": 1.0,
+    "zero_script_leak_rate": 1.0,
+    "negative_rejection_rate": 1.0,
+    "counts": {
+      "found": "15/15",
+      "citation_correct": "15/15",
+      "verbatim_grounded": "15/15",
+      "zero_script_leak": "15/15",
+      "negative_rejected": "4/4"
+    }
+  },
+  "by_query_type": {
+    "kannada": {
+      "total": 5,
+      "found": 5,
+      "citation_ok": 5,
+      "verbatim_ok": 5
+    },
+    "english": {
+      "total": 5,
+      "found": 5,
+      "citation_ok": 5,
+      "verbatim_ok": 5
+    },
+    "mixed": {
+      "total": 5,
+      "found": 5,
+      "citation_ok": 5,
+      "verbatim_ok": 5
+    }
+  },
+  "latency_ms": {
+    "avg": 30.55,
+    "p95": 47.07,
+    "max": 47.07
+  },
+  "memory_mb": {
+    "VmHWM": 19.73,
+    "VmRSS": 19.5
+  },
+  "results": [
+    {
+      "id": "kn_c6_01",
+      "type": "kannada",
+      "query": "ತಾಯಿಬೇರು ಮತ್ತು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "6th Kannada Science Part - 1",
+        "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+        "pages": [
+          34,
+          35,
+          36,
+          37,
+          44,
+          45,
+          46,
+          47
+        ]
+      },
+      "answer_text": "ಈ ಸಸ್ನದ ಬೇರುಗಳು ಒಂದು ಮುಖ್ಯ ಬೇರನ್ನು ಹೊಂದಿರುತ್ತದೆ ಮತ್ತು ಆದರಿಂದ ಕವಲೊಡೆದು ಸಣ್ಣ ಬೇರುಗಳು ಹುಟ್ಟರುತ್ತವೆ.\nಇನ್ನೊಂದೆಡೆ ನಿಂಬೆಹುಲ್ಲು ತಂತುಬೇರುಗಳನ್ನು ಮತ್ತು ಅದರ ಎಲೆಗಳು ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸವನ್ನು ಹೊಂದಿವೆ.\nಸಾಮಾನ್ಯವಾಗಿ ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸ ಹೊಂದಿರುವ ಸಸ್ಯಗಳು ತಾಯಿಬೇರನ್ನು ಹಾಗೂ ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಹೊಂದಿರುವ ಸಸ್ಯಗಳು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ.\nದ್ವಿದಳ ಸಸ್ಯಗಳು ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಾಯಿಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿದ್ದರೆ, ಏಕದಳ ಸಸ್ಯಗಳು ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆ ಹೊಂದಿರುತ್ತವೆ.\nಏಕದಳ ಸಸ್ಯಗಳು ಸಾಮಾನ್ಯವಾಗಿ ತಮ್ಮ ಎಲೆಗಳಲ್ಲಿ ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಂತುಬೇರು ಹೊಂದಿದ್ದರೆ, ದ್ವಿದಳ ಸಸ್ಯಗಳಲ್ಲಿ ಎಲೆಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸವನ್ನು ಮತ್ತು ತಾಯಿಬೇರುಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ.",
+      "formatted_citations": [
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ | ಪುಟಗಳು 34–37",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ | ಪುಟಗಳು 44–47"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class6_part1_ch02_004",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+          "page_numbers": [
+            34,
+            35,
+            36,
+            37
+          ],
+          "page_start": 34,
+          "page_end": 37
+        },
+        {
+          "chunk_id": "class6_part1_ch02_008",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+          "page_numbers": [
+            44,
+            45,
+            46,
+            47
+          ],
+          "page_start": 44,
+          "page_end": 47
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 3.86,
+        "extraction": 14.43,
+        "total": 18.47
+      }
+    },
+    {
+      "id": "kn_c6_06",
+      "type": "kannada",
+      "query": "ನೀರಿನ ಆವಿಯಾಗುವಿಕೆ ಮತ್ತು ಮಳೆ ಹೇಗೆ ಉಂಟಾಗುತ್ತದೆ?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "6th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 8: ನೀರಿನ ಸ್ಥಿತಿಗಳ ಮೂಲಕ ಒಂದು ಪಯಣ",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ]
+      },
+      "answer_text": "ಈ ಸಂದರ್ಭದಲ್ಲಿ, ಬಾಟಲಿಯಲ್ಲಿನ ನೀರಿನ ಮೇಲೆ ಮಬ್ಬಾದ ಮೋಡಗಳಂತ ರಚನೆಯನ್ನು ನೀವು ಗಮನಿಸುವಿರಿ.\nನೀರನ್ನು ಅದರ ಆವಿ ಸ್ಥಿತಿಗೆ ಪರಿವರ್ತಿಸುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಆವಿಯಾಗುವಿಕೆ ಎನ್ನುವರು.\nಗಾಳಿಯಲ್ಲಿನ ನೀರಾವಿಯು ಸಾಂದ್ರೀಕರಣಗೊಂಡು ನೀರಿನ ಸಣ್ಣ ಹನಿಗಳನ್ನು ರೂಪಿಸುತ್ತದೆ, ಅದು ಮೋಡಗಳಂತೆ ಕಾಣುತ್ತದೆ.\nಭೂಮಿಯ ಮೇಲ್ಮೈ ಮತ್ತು ವಾತಾವರಣದ ನಡುವಣ ನೀರಿನ ಪರಿಚಲನೆಯನ್ನು ಜಲಚಕ್ರ ಎನ್ನುತ್ತಾರೆ.\nಇದನ್ನು ಮಳೆನೀರು ಕೊಯ್ಲು ಎನ್ನುವರು.",
+      "formatted_citations": [
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 8: ನೀರಿನ ಸ್ಥಿತಿಗಳ ಮೂಲಕ ಒಂದು ಪಯಣ | ಪುಟಗಳು 40–43",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 11: ನಿಸರ್ಗದ ಸಂಪತ್ತು | ಪುಟಗಳು 99–101"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class6_part2_ch08_007",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 8: ನೀರಿನ ಸ್ಥಿತಿಗಳ ಮೂಲಕ ಒಂದು ಪಯಣ",
+          "page_numbers": [
+            40,
+            41,
+            42,
+            43
+          ],
+          "page_start": 40,
+          "page_end": 43
+        },
+        {
+          "chunk_id": "class6_part2_ch11_003",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 11: ನಿಸರ್ಗದ ಸಂಪತ್ತು",
+          "page_numbers": [
+            99,
+            100,
+            101
+          ],
+          "page_start": 99,
+          "page_end": 101
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 5.72,
+        "extraction": 26.08,
+        "total": 31.9
+      }
+    },
+    {
+      "id": "kn_c7_02",
+      "type": "kannada",
+      "query": "ಲೋಹಗಳ ಕುಟ್ಯತೆ ಮತ್ತು ಬಿಧುರತೆ ಗುಣಗಳು ಎಂದರೇನು?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 1",
+        "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+        "pages": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ]
+      },
+      "answer_text": "ವಸ್ತುಗಳನ್ನು ಬಡಿದು ತೆಳುವಾದ ಹಾಳೆಗಳಾಗಿಸುವ ಈ ಗುಣವನ್ನು ಕುಟ್ಯತೆ ಎನ್ನುವರು.\nಅವು ಮುರಿದು ಚೂರುಗಳಾಗುತ್ತವೆ ಮತ್ತು ಈ ಗುಣವನ್ನು ಬಿಧುರತೆ ಎನ್ನುವರು.\nರಿಂಗಣದ೦ತಹ ಶಬ್ದವನ್ನು ಉಂಟುಮಾಡುವ ಲೋಹಗಳ ಈ ಗುಣವನ್ನು ಶಾಬ್ದನ (50101005) ಎನ್ನುವರು.\nಇ ಸಾಮಾನ್ಯವಾಗಿ ಲೋಹಗಳು ಕುಟ್ಯ ಮತ್ತು ತನ್ಯ ಗುಣಗಳನ್ನು ಹೊಂದಿವೆ.\nಅವುಗಳ ಗುಣಗಳ ಆಧಾರದ ಮೇಲೆ ಲೋಹಗಳು ಮತ್ತು ಆಲೋಹಗಳನ್ನು ವ್ಯತ್ಯಾಸಿಸಲಾಗಿದೆ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 69–72",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 72–74",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 83–86",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 81–83"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part1_ch04_002",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            69,
+            70,
+            71,
+            72
+          ],
+          "page_start": 69,
+          "page_end": 72
+        },
+        {
+          "chunk_id": "class7_part1_ch04_003",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            72,
+            73,
+            74
+          ],
+          "page_start": 72,
+          "page_end": 74
+        },
+        {
+          "chunk_id": "class7_part1_ch04_008",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            83,
+            84,
+            85,
+            86
+          ],
+          "page_start": 83,
+          "page_end": 86
+        },
+        {
+          "chunk_id": "class7_part1_ch04_007",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            81,
+            82,
+            83
+          ],
+          "page_start": 81,
+          "page_end": 83
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 1.83,
+        "extraction": 34.61,
+        "total": 36.46
+      }
+    },
+    {
+      "id": "kn_c7_07",
+      "type": "kannada",
+      "query": "ಸಸ್ಯಗಳಲ್ಲಿ ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಮತ್ತು ಕ್ಲೋರೋಫಿಲ್‌ ಪಾತ್ರ ಏನು?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+        "pages": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "answer_text": "ಆದ್ದರಿ೦ದ, ಎಲೆಗಳನ್ನು ಸಸ್ಯಗಳ “ಆಹಾರ ಕಾರ್ಪಾನೆಗಳು' ಎಂದೂ ಕರೆಯುವರು.\nಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಕ್ಷೋರೋಫಿಲ್‌ ಇರುವಿಕೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಈ ಪಕ್ರಿಯೆಯನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.\nಇಲ್ಲಿಯವರೆಗೆ, ಸಸ್ಯಗಳು ಗಾಳಿ ಮತ್ತು ನೀರಿನಿ೦ದ ಕಾರ್ಬನ್‌ ಡೈಲಕ್ಸೈಡ್‌ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ ಮತ್ತು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿಕೊಂಡು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಪಕ್ರಿಯೆಯಿಂದ ತಮ್ಮ ಆಹಾರವನ್ನು ತಯಾರಿಸುತ್ತವೆ ಎಂದು ನಾವು ಕಲಿತಿದ್ದೇವೆ.\nಸಸ್ಯಗಳಲ್ಲಿ ಪಿಷ್ಟದ ರೂಪದಲ್ಲಿ ಆಹಾರವನ್ನು ತಯಾರಿಸುವಲ್ಲಿ ಕ್ಲೋರೋಫಿಲ್‌ ವಹಿಸುವ ಪಾತ್ರವನ್ನು ನಾವೀಗ ಕ೦ಡುಹಿಡಿಯೋಣ.\nಆದರೆ ಸಸ್ಯಗಳಲ್ಲಿ ಪಿಷ್ಟದ ರೂಪದಲ್ಲಿ ಆಹಾರದ :ಉತ್ಪಾದನೆಗೆ ಸೂರ್ಯನ ಬೆಳಕು ಸಹಾಯ ಮಾಡುತ್ತದೆಯೇ ಎಂದು ಅವನಿಗೆ ಆಶ್ಚರ್ಯ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 74–77",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 77–79",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 72–74"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part2_ch10_003",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            74,
+            75,
+            76,
+            77
+          ],
+          "page_start": 74,
+          "page_end": 77
+        },
+        {
+          "chunk_id": "class7_part2_ch10_004",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            77,
+            78,
+            79
+          ],
+          "page_start": 77,
+          "page_end": 79
+        },
+        {
+          "chunk_id": "class7_part2_ch10_002",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            72,
+            73,
+            74
+          ],
+          "page_start": 72,
+          "page_end": 74
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 6.35,
+        "extraction": 32.28,
+        "total": 38.86
+      }
+    },
+    {
+      "id": "kn_c8_03",
+      "type": "kannada",
+      "query": "ಒತ್ತಡದ ಏಕಮಾನ ಪ್ಯಾಸ್ಕಲ್‌ ಮತ್ತು ನ್ಯೂಟನ್‌ ಎಂದರೇನು?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "8th Kannada Science Part 1",
+        "chapter": "ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು",
+        "pages": [
+          107,
+          108,
+          109,
+          110,
+          113,
+          114,
+          115
+        ]
+      },
+      "answer_text": "9 ಒತ್ತಡದ 51 ಏಕಮಾನ ನ್ಯೂಟನ್‌/ಮೀಟರ್‌* (೫/73) ಆಗಿದೆ.\nಆದ್ದರಿ೦ದ, ಒತ್ತಡದ 51 ಏಕಮಾನ ನ್ಯೂಟನ್‌/ ಚದರ ಮೀಟರ್‌\nಈ ಏಕಮಾನವನ್ನು ಪ್ಯಾಸ್ಕಲ್‌ ಎಂದೂ ಕರೆಯುವರು ಮತ್ತು 7೩ ಎಂಬ ಸಂಕೇತದಿಂದ ಸೂಚಿಸುವರು.\nಒತ್ತಡದ 51 ಏಕಮಾನ ೫/೫3 ಆಗಿದೆ, ಇದನ್ನು ಪ್ಯಾಸ್ಕಲ್‌ (8ಖ ಎಂದೂ ಕರೆಯಲಾಗುತ್ತದೆ.\nಆದಾಗ್ಯೂ, ಗಾಳಿಯ ಒತ್ತಡದ ಪ್ರಾಯೋಗಿಕ ಏಕಮಾನವು ಮಿಲಿಬಾರ್‌ (೫೫) ಆಗಿದ್ದು, ಇದು 100 8೩ ಗೆ ಸಮನಾಗಿರುತ್ತದೆ.",
+      "formatted_citations": [
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 1 | ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು | ಪುಟಗಳು 120–122",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 1 | ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು | ಪುಟಗಳು 107–110",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 1 | ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು | ಪುಟಗಳು 113–115"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class8_part1_ch06_009",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು",
+          "page_numbers": [
+            120,
+            121,
+            122
+          ],
+          "page_start": 120,
+          "page_end": 122
+        },
+        {
+          "chunk_id": "class8_part1_ch06_002",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು",
+          "page_numbers": [
+            107,
+            108,
+            109,
+            110
+          ],
+          "page_start": 107,
+          "page_end": 110
+        },
+        {
+          "chunk_id": "class8_part1_ch06_005",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು",
+          "page_numbers": [
+            113,
+            114,
+            115
+          ],
+          "page_start": 113,
+          "page_end": 115
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 2.91,
+        "extraction": 36.3,
+        "total": 39.25
+      }
+    },
+    {
+      "id": "en_01",
+      "type": "english",
+      "query": "Explain photosynthesis and chlorophyll in plants",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+        "pages": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "answer_text": "ಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಕ್ಷೋರೋಫಿಲ್‌ ಇರುವಿಕೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಈ ಪಕ್ರಿಯೆಯನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.\nಇಲ್ಲಿಯವರೆಗೆ, ಸಸ್ಯಗಳು ಗಾಳಿ ಮತ್ತು ನೀರಿನಿ೦ದ ಕಾರ್ಬನ್‌ ಡೈಲಕ್ಸೈಡ್‌ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ ಮತ್ತು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿಕೊಂಡು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಪಕ್ರಿಯೆಯಿಂದ ತಮ್ಮ ಆಹಾರವನ್ನು ತಯಾರಿಸುತ್ತವೆ ಎಂದು ನಾವು ಕಲಿತಿದ್ದೇವೆ.\nಆದ್ದರಿ೦ದ, ಎಲೆಗಳನ್ನು ಸಸ್ಯಗಳ “ಆಹಾರ ಕಾರ್ಪಾನೆಗಳು' ಎಂದೂ ಕರೆಯುವರು.\nಸಸ್ಯಗಳಲ್ಲಿ ಪಿಷ್ಟದ ರೂಪದಲ್ಲಿ ಆಹಾರವನ್ನು ತಯಾರಿಸುವಲ್ಲಿ ಕ್ಲೋರೋಫಿಲ್‌ ವಹಿಸುವ ಪಾತ್ರವನ್ನು ನಾವೀಗ ಕ೦ಡುಹಿಡಿಯೋಣ.\nಸೂರ್ಯನ ಬೆಳಕಿನ ಉಪಸ್ಥಿತಿಯಲ್ಲಿ ಸಸ್ಯಗಳು ಗಾಳಿಯಿಂದ ಕಾರ್ಬನ್‌ ಡೈಆಕ್ಸೈಡ್‌ ಅನ್ನು ಮತ್ತು ಮಣ್ಣಿನಿಂದ ನೀರನ್ನು ಪಡೆದು ಆಹಾರವನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಪ್ರಕ್ರಿಯೆಯ ಮೂಲಕ ತಯಾರಿಸುತ್ತವೆ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 77–79",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 74–77",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 72–74",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 13: ನಮ್ಮ ಮನೆ: ಭೂಮಿ, ಜೀವಸಂಕುಲಗಳನ್ನು ಪೋಷಿಸುವ ಅನನ್ಯ ಗ್ರಹ | ಪುಟಗಳು 123–124"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part2_ch10_004",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            77,
+            78,
+            79
+          ],
+          "page_start": 77,
+          "page_end": 79
+        },
+        {
+          "chunk_id": "class7_part2_ch10_003",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            74,
+            75,
+            76,
+            77
+          ],
+          "page_start": 74,
+          "page_end": 77
+        },
+        {
+          "chunk_id": "class7_part2_ch10_002",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            72,
+            73,
+            74
+          ],
+          "page_start": 72,
+          "page_end": 74
+        },
+        {
+          "chunk_id": "class8_part2_ch13_005",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 13: ನಮ್ಮ ಮನೆ: ಭೂಮಿ, ಜೀವಸಂಕುಲಗಳನ್ನು ಪೋಷಿಸುವ ಅನನ್ಯ ಗ್ರಹ",
+          "page_numbers": [
+            123,
+            124
+          ],
+          "page_start": 123,
+          "page_end": 124
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 6.2,
+        "extraction": 32.6,
+        "total": 38.96
+      }
+    },
+    {
+      "id": "en_02",
+      "type": "english",
+      "query": "What is malleability and brittleness of metals?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 1",
+        "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+        "pages": [
+          67,
+          68,
+          69,
+          70,
+          71,
+          72
+        ]
+      },
+      "answer_text": "ವಸ್ತುಗಳನ್ನು ಬಡಿದು ತೆಳುವಾದ ಹಾಳೆಗಳಾಗಿಸುವ ಈ ಗುಣವನ್ನು ಕುಟ್ಯತೆ ಎನ್ನುವರು.\nಅವು ಮುರಿದು ಚೂರುಗಳಾಗುತ್ತವೆ ಮತ್ತು ಈ ಗುಣವನ್ನು ಬಿಧುರತೆ ಎನ್ನುವರು.\nತಾಮ್ರ, ಅಲ್ಯುಮಿನಿಯಂ ಮತ್ತು ಕಬ್ಬಿಣದಂತಹ ವಸ್ತುಗಳನ್ನು ಲೋಹಗಳು ಎನ್ನುವರು.\nಸಲ್ಫರ್‌ ಮತ್ತು ಫಾಸ್ಫರಸ್‌ನಂತಹ ವಸ್ತುಗಳು ಗಾಳಿ ಮತ್ತು ನೀರಿನೊಂದಿಗೆ ಲೋಹಗಳಿಗಿಂತ ವಿಭಿನ್ನ ವಾಗಿ ಪ್ರತಿವರ್ತಿಸುತ್ತವೆ.\nಇ ಸಾಮಾನ್ಯವಾಗಿ ಲೋಹಗಳು ಕುಟ್ಯ ಮತ್ತು ತನ್ಯ ಗುಣಗಳನ್ನು ಹೊಂದಿವೆ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 69–72",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 67–69",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 81–83",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು | ಪುಟಗಳು 83–86"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part1_ch04_002",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            69,
+            70,
+            71,
+            72
+          ],
+          "page_start": 69,
+          "page_end": 72
+        },
+        {
+          "chunk_id": "class7_part1_ch04_001",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            67,
+            68,
+            69
+          ],
+          "page_start": 67,
+          "page_end": 69
+        },
+        {
+          "chunk_id": "class7_part1_ch04_007",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            81,
+            82,
+            83
+          ],
+          "page_start": 81,
+          "page_end": 83
+        },
+        {
+          "chunk_id": "class7_part1_ch04_008",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+          "page_numbers": [
+            83,
+            84,
+            85,
+            86
+          ],
+          "page_start": 83,
+          "page_end": 86
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 3.92,
+        "extraction": 35.4,
+        "total": 39.36
+      }
+    },
+    {
+      "id": "en_04",
+      "type": "english",
+      "query": "What is a thermometer and how is temperature measured?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "6th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "answer_text": "ನಮ್ಮ ದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಅಳೆಯಲು ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕವನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ.\nವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕಗಳನ್ನು ಮಾನವ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಲು ಬಳಸಲಾಗುತ್ತದೆ.\nಇವುಗಳನ್ನು ಡಿಜಿಟಲ್‌ ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕ ಎಂದೂ ಕರೆಯುವರು ಮತ್ತು ಇದು ಬ್ಯಾಟರಿ ಚಾಲಿತವಾಗಿದೆ.\nದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಅಳೆಯಲು ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.\nವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಸೆಲ್ಸಿಯಸ್‌ ಮಾಪನ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಮಾಪನವನ್ನು ಬಳಸುತ್ತವೆ.",
+      "formatted_citations": [
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 20–23",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 3–5",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 15–20",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 5–8"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class6_part2_ch07_006",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_start": 20,
+          "page_end": 23
+        },
+        {
+          "chunk_id": "class6_part2_ch07_001",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            3,
+            4,
+            5
+          ],
+          "page_start": 3,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class6_part2_ch07_005",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_start": 15,
+          "page_end": 20
+        },
+        {
+          "chunk_id": "class6_part2_ch07_002",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "page_start": 5,
+          "page_end": 8
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 5.2,
+        "extraction": 32.75,
+        "total": 38.08
+      }
+    },
+    {
+      "id": "en_05",
+      "type": "english",
+      "query": "Explain taproot and fibrous root systems in plants",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "6th Kannada Science Part - 1",
+        "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+        "pages": [
+          34,
+          35,
+          36,
+          37,
+          44,
+          45,
+          46,
+          47
+        ]
+      },
+      "answer_text": "ಈ ಸಸ್ನದ ಬೇರುಗಳು ಒಂದು ಮುಖ್ಯ ಬೇರನ್ನು ಹೊಂದಿರುತ್ತದೆ ಮತ್ತು ಆದರಿಂದ ಕವಲೊಡೆದು ಸಣ್ಣ ಬೇರುಗಳು ಹುಟ್ಟರುತ್ತವೆ.\nಸಾಮಾನ್ಯವಾಗಿ ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸ ಹೊಂದಿರುವ ಸಸ್ಯಗಳು ತಾಯಿಬೇರನ್ನು ಹಾಗೂ ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಹೊಂದಿರುವ ಸಸ್ಯಗಳು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿರುತ್ತವೆ.\nಗೋಧಿ ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಹೊಂದಿರುವ ಎಲೆ ಮತ್ತು ತಂತುಬೇರು ಹೊಂದಿರುವ ಸಸ್ಯಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆಯಾಗಿದೆ.\nದ್ವಿದಳ ಸಸ್ಯಗಳು ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಾಯಿಬೇರು ವ್ಯವಸ್ಥೆಯನ್ನು ಹೊಂದಿದ್ದರೆ, ಏಕದಳ ಸಸ್ಯಗಳು ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆ ಹೊಂದಿರುತ್ತವೆ.\nಏಕದಳ ಸಸ್ಯಗಳು ಸಾಮಾನ್ಯವಾಗಿ ತಮ್ಮ ಎಲೆಗಳಲ್ಲಿ ಸಮಾಂತರ ನಾಳವಿನ್ಯಾಸ ಮತ್ತು ತಂತುಬೇರು ಹೊಂದಿದ್ದರೆ, ದ್ವಿದಳ ಸಸ್ಯಗಳಲ್ಲಿ ಎಲೆಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಜಾಲಬಂಧ ನಾಳವಿನ್ಯಾಸವನ್ನು ಮತ್ತು ತಾಯಿಬೇರುಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ.",
+      "formatted_citations": [
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ | ಪುಟಗಳು 34–37",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ | ಪುಟಗಳು 44–47"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class6_part1_ch02_004",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+          "page_numbers": [
+            34,
+            35,
+            36,
+            37
+          ],
+          "page_start": 34,
+          "page_end": 37
+        },
+        {
+          "chunk_id": "class6_part1_ch02_008",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+          "page_numbers": [
+            44,
+            45,
+            46,
+            47
+          ],
+          "page_start": 44,
+          "page_end": 47
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 6.53,
+        "extraction": 38.42,
+        "total": 45.31
+      }
+    },
+    {
+      "id": "en_07",
+      "type": "english",
+      "query": "What are solute, solvent, and solution?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "8th Kannada Science Part 2",
+        "chapter": "ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು",
+        "pages": [
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      "answer_text": "ಒಂದು ಘನವನ್ನು ದ್ರವದೊಂದಿಗೆ ಬೆರೆಸಿ ದ್ರಾವಣವನ್ನು ತಯಾರಿಸಿದಾಗಲೆಲ್ಲಾ, ಘನ ಘಟಕವನ್ನು ದ್ರಾವ್ಯ ೫ ಎನ್ನುವರು ಮತ್ತು ದ್ರವ ಘಟಕವನ್ನು ದ್ರಾವಕ ಎನ್ನುವರು.\nದ್ರಾವ್ಯವು ದ್ರಾವಕದಲ್ಲಿ ವಿಲೀನವಾಗಿ ದ್ರಾವಣವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ «ಚಿತ್ರ 9.3).\nಅಂತಹ ಸಂದರ್ಭಗಳಲ್ಲಿ, ಸಣ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಇರುವ ವಸ್ತುವನ್ನು ದ್ರಾವ್ಯ ಎಂದರೆ, ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ಇರುವ ವಸ್ತುವನ್ನು ದ್ರಾವಕ ಎನ್ನುವರು.\nಎರಡು ದ್ರವಗಳನ್ನು ಬೆರೆಸಿ ತಯಾರಿಸಿದ ದ್ರಾವಣದಲ್ಲಿ, ಕಡಿಮೆ ಪ್ರಮಾಣದಲ್ಲಿರುವ ಘಟಕವನ್ನು ದ್ರಾವ್ಯ ಎ೦ದೂ ಮತ್ತು ಅಧಿಕ ಪ್ರಮಾಣದಲ್ಲಿರುವ ಇನ್ನೊಂದು ಘಟಕವನ್ನು ದ್ರಾವಕ ಎಂದೂ ಕರೆಯುವರು.\nನಿಗದಿತ ಪ್ರಮಾಣದ ದ್ರಾವಣದಲ್ಲಿ (ಅಥವಾ ದ್ರಾವಕದಲ್ಲಿ) ಇರುವ ದ್ರಾವ್ಯದ ಪ್ರಮಾಣವನ್ನು ಅದರ ಸಾರತೆ ಎನ್ನುವರು.",
+      "formatted_citations": [
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು | ಪುಟಗಳು 29–31",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು | ಪುಟಗಳು 44–47",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು | ಪುಟಗಳು 31–33"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class8_part2_ch09_001",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು",
+          "page_numbers": [
+            29,
+            30,
+            31
+          ],
+          "page_start": 29,
+          "page_end": 31
+        },
+        {
+          "chunk_id": "class8_part2_ch09_009",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು",
+          "page_numbers": [
+            44,
+            45,
+            46,
+            47
+          ],
+          "page_start": 44,
+          "page_end": 47
+        },
+        {
+          "chunk_id": "class8_part2_ch09_002",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು",
+          "page_numbers": [
+            31,
+            32,
+            33
+          ],
+          "page_start": 31,
+          "page_end": 33
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 4.26,
+        "extraction": 32.64,
+        "total": 36.99
+      }
+    },
+    {
+      "id": "mix_01",
+      "type": "mixed",
+      "query": "photosynthesis ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ಹೇಗೆ ತಯಾರಿಸುತ್ತವೆ?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+        "pages": [
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "answer_text": "ಹೀಗಾಗಿ, ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ಸಂಶ್ಲೇಷಿಸಲು, ಸಾಗಣೆ ಮಾಡಲು ಮತ್ತು ಬಳಸಿಕೊಳ್ಳಲು ವಿಭಿನ್ನ ಕಾರ್ಯವಿಧಾನಗಳನ್ನು ಹೊಂದಿವೆ.\nಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಕ್ಷೋರೋಫಿಲ್‌ ಇರುವಿಕೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ತಯಾರಿಸುವ ಈ ಪಕ್ರಿಯೆಯನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.\nಇಲ್ಲಿಯವರೆಗೆ, ಸಸ್ಯಗಳು ಗಾಳಿ ಮತ್ತು ನೀರಿನಿ೦ದ ಕಾರ್ಬನ್‌ ಡೈಲಕ್ಸೈಡ್‌ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತವೆ ಮತ್ತು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿಕೊಂಡು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಪಕ್ರಿಯೆಯಿಂದ ತಮ್ಮ ಆಹಾರವನ್ನು ತಯಾರಿಸುತ್ತವೆ ಎಂದು ನಾವು ಕಲಿತಿದ್ದೇವೆ.\nಆದ್ದರಿ೦ದ, ಎಲೆಗಳನ್ನು ಸಸ್ಯಗಳ “ಆಹಾರ ಕಾರ್ಪಾನೆಗಳು' ಎಂದೂ ಕರೆಯುವರು.\nಸೂರ್ಯನ ಬೆಳಕಿನ ಉಪಸ್ಥಿತಿಯಲ್ಲಿ ಸಸ್ಯಗಳು ಗಾಳಿಯಿಂದ ಕಾರ್ಬನ್‌ ಡೈಆಕ್ಸೈಡ್‌ ಅನ್ನು ಮತ್ತು ಮಣ್ಣಿನಿಂದ ನೀರನ್ನು ಪಡೆದು ಆಹಾರವನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಪ್ರಕ್ರಿಯೆಯ ಮೂಲಕ ತಯಾರಿಸುತ್ತವೆ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 83–85",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 77–79",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು | ಪುಟಗಳು 74–77",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 13: ನಮ್ಮ ಮನೆ: ಭೂಮಿ, ಜೀವಸಂಕುಲಗಳನ್ನು ಪೋಷಿಸುವ ಅನನ್ಯ ಗ್ರಹ | ಪುಟಗಳು 123–124"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part2_ch10_007",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            83,
+            84,
+            85
+          ],
+          "page_start": 83,
+          "page_end": 85
+        },
+        {
+          "chunk_id": "class7_part2_ch10_004",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            77,
+            78,
+            79
+          ],
+          "page_start": 77,
+          "page_end": 79
+        },
+        {
+          "chunk_id": "class7_part2_ch10_003",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+          "page_numbers": [
+            74,
+            75,
+            76,
+            77
+          ],
+          "page_start": 74,
+          "page_end": 77
+        },
+        {
+          "chunk_id": "class8_part2_ch13_005",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 13: ನಮ್ಮ ಮನೆ: ಭೂಮಿ, ಜೀವಸಂಕುಲಗಳನ್ನು ಪೋಷಿಸುವ ಅನನ್ಯ ಗ್ರಹ",
+          "page_numbers": [
+            123,
+            124
+          ],
+          "page_start": 123,
+          "page_end": 124
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 8.5,
+        "extraction": 38.42,
+        "total": 47.07
+      }
+    },
+    {
+      "id": "mix_02",
+      "type": "mixed",
+      "query": "thermometer ಬಳಸಿ ದೇಹದ ತಾಪವನ್ನು ಹೇಗೆ ಅಳೆಯುತ್ತಾರೆ?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "6th Kannada Science Part - 2",
+        "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+        "pages": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "answer_text": "ಸಣ್ಣ ಮಕ್ಕಳು ಅಥವಾ ವೃದ್ಧರ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಲು, ಡಿಜಿಟಲ್‌ ತಾಪಮಾಪಕವನ್ನು ಕಂಕುಳಿನಲ್ಲಿ ಇರಿಸಬಹುದು.\nದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಅಳೆಯಲು ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.\nನಮ್ಮ ದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಅಳೆಯಲು ಪ್ರಯೋಗಶಾಲಾ ತಾಪಮಾಪಕವನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ.\nವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕಗಳನ್ನು ಮಾನವ ದೇಹದ ತಾಪವನ್ನು ಅಳೆಯಲು ಬಳಸಲಾಗುತ್ತದೆ.\nನಮ್ಮ ದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಅಳೆಯಲು ಬಳಸುವ ತಾಪಮಾಪಕದ ಬಗ್ಗೆ ನಿಮಗೆ ತಿಳಿದಿರಬಹುದು.",
+      "formatted_citations": [
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 5–8",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 15–20",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 20–23",
+        "6ನೇ ತರಗತಿ | 6th Kannada Science Part - 2 | ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ | ಪುಟಗಳು 3–5"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class6_part2_ch07_002",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "page_start": 5,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class6_part2_ch07_005",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "page_start": 15,
+          "page_end": 20
+        },
+        {
+          "chunk_id": "class6_part2_ch07_006",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "page_start": 20,
+          "page_end": 23
+        },
+        {
+          "chunk_id": "class6_part2_ch07_001",
+          "class": "class6",
+          "subject": "Science",
+          "textbook": "6th Kannada Science Part - 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+          "page_numbers": [
+            3,
+            4,
+            5
+          ],
+          "page_start": 3,
+          "page_end": 5
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 7.78,
+        "extraction": 34.12,
+        "total": 42.13
+      }
+    },
+    {
+      "id": "mix_03",
+      "type": "mixed",
+      "query": "acid ಮತ್ತು base ಪರೀಕ್ಷೆಗೆ litmus ಕಾಗದ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "7th Kannada Science Part - 1",
+        "chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+        "pages": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      "answer_text": "ನಾವು ತೀರ್ಮಾನಿಸಬಹುದು; ಆದ್ದರಿ೦ದ, ಇದು ಆಮ್ಲ-ಪ್ರತ್ಯಾಮ್ಲ ಸೂಚಕಕ್ಕೆ ಮತ್ತೊಂದು ಉದಾಹರಣೆಯಾಗಿದೆ.\nಇದು ದ್ರಾವಣ ಹಾಗೂ ಲಿಟ್ಮಸ್‌ ಕಾಗದ ಎನ್ನುವ ಕಾಗದದ ಪಟ್ಟಿಗಳೆಂಬ ಎರಡು ರೂಪದಲ್ಲಿ ಲಭ್ಯವಿದೆ.\nಆಮ್ಲೀಯ ಮತ್ತು, ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣಗಳಲ್ಲಿ ಲಿಟ್ಮಸ್‌ ವಿಭಿನ್ನ\nಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ದ್ರಾವಣಗಳಲ್ಲಿ ವಿಭಿನ್ನ ಬಣ್ಣಗಳನ್ನು ತೋರಿಸುವ ವಸ್ತುಗಳನ್ನು ಆಮ್ಲ-ಪ್ರತ್ಯಾಮ್ಸ ಸೂಚಕಗಳು ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.\n1 ಆಮ್ಲೀಯ ಅಥವಾ ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮಾಧ್ಯಮದಲ್ಲಿ ವಾಸನೆಯು ಬದಲಾಗುವ ಕೆಲವು ಟಃ ಪದಾರ್ಥಗಳಿವೆ.",
+      "formatted_citations": [
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ | ಪುಟಗಳು 33–35",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ | ಪುಟಗಳು 28–30",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ | ಪುಟಗಳು 40–42",
+        "7ನೇ ತರಗತಿ | 7th Kannada Science Part - 1 | ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ | ಪುಟಗಳು 35–38"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class7_part1_ch02_004",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+          "page_numbers": [
+            33,
+            34,
+            35
+          ],
+          "page_start": 33,
+          "page_end": 35
+        },
+        {
+          "chunk_id": "class7_part1_ch02_002",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+          "page_numbers": [
+            28,
+            29,
+            30
+          ],
+          "page_start": 28,
+          "page_end": 30
+        },
+        {
+          "chunk_id": "class7_part1_ch02_007",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+          "page_numbers": [
+            40,
+            41,
+            42
+          ],
+          "page_start": 40,
+          "page_end": 42
+        },
+        {
+          "chunk_id": "class7_part1_ch02_005",
+          "class": "class7",
+          "subject": "Science",
+          "textbook": "7th Kannada Science Part - 1",
+          "part": "1",
+          "chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+          "page_numbers": [
+            35,
+            36,
+            37,
+            38
+          ],
+          "page_start": 35,
+          "page_end": 38
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 9.72,
+        "extraction": 34.33,
+        "total": 44.22
+      }
+    },
+    {
+      "id": "mix_04",
+      "type": "mixed",
+      "query": "convex mirror ಮತ್ತು concave mirror ಎಂದರೇನು?",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "8th Kannada Science Part 2",
+        "chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+        "pages": [
+          49,
+          50,
+          51,
+          52,
+          53
+        ]
+      },
+      "answer_text": "ಹೊರಮುಖವಾಗಿ ಉಬ್ಬರುವ ಪ್ರತಿಫಲಿಸುವ ಮೇಲ್ಮೈಯನ್ನು ಹೊಂದಿರುವ ಗೋಳೀಯ ದರ್ಪಣವನ್ನು ಪೀನ ದರ್ಪಣ ಎನ್ನುವರು (ಚಿತ್ರ 10.3ಖ.\nಪ್ರತಿಫಲನದ ನಿಯಮಗಳು ಸಮತಲ, ನಿಮ್ನ ಮತ್ತು ಪೀನ ಹೀಗೆ ಎಲ್ಲಾ ರೀತಿಯ ದರ್ಪಣಗಳಿಗೂ ಅನ್ವಯಿಸುತ್ತದೆ.\nಅಲ್ಲದೆ, ಪೀನ ದರ್ಪಣದ ಹೊರ ಮೇಲ್ಮೈ ಉಬ್ಬಿರುವುದರಿಂದ,.\nದರ್ಪಣವು ಒಳಮುಖವಾಗಿ ಗಿ ಅಥವಾ ಹೊರಮುಖವಾಗಿ ವಕ್ರವಾಗಿದ್ದಾಗ, ಅವುಗಳಲ್ಲಿ ನಿಮ್ಮ ಪ್ರತಿಬಿ೦ಬವು ವಿಭಿನ್ನವಾಗಿ ಕಾಣುತ್ತದೆ!” ಮೀನಾಳ ಕುತೂಹಲ ಹೆಚ್ಚಾಯಿತು ಮತ್ತು ಈ ಗೋಳೀಯ ದರ್ಪಣಗಳ ಬಗ್ಗೆ ತನ್ನ ಶಿಕ್ಷಕಿಯೊ೦ಂದಿಗೆ ಮಾತನಾಡಲು ಅವಳು ನಿರ್ಧರಿಸಿದಳು.\nಪ್ರತಿಫಲಿಸುವ ಮೇಲ್ಮೈ ಒಳಮುಖವಾಗಿ ವಕ್ರವಾಗಿರುವ ಗೋಳೀಯ ದರ್ಪಣವನ್ನು ನಿಮ್ನ ದರ್ಪಣ ಎನ್ನುವರು.",
+      "formatted_citations": [
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು | ಪುಟಗಳು 51–53",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು | ಪುಟಗಳು 63–66",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು | ಪುಟಗಳು 53–55",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು | ಪುಟಗಳು 49–51"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class8_part2_ch10_002",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+          "page_numbers": [
+            51,
+            52,
+            53
+          ],
+          "page_start": 51,
+          "page_end": 53
+        },
+        {
+          "chunk_id": "class8_part2_ch10_008",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+          "page_numbers": [
+            63,
+            64,
+            65,
+            66
+          ],
+          "page_start": 63,
+          "page_end": 66
+        },
+        {
+          "chunk_id": "class8_part2_ch10_003",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+          "page_numbers": [
+            53,
+            54,
+            55
+          ],
+          "page_start": 53,
+          "page_end": 55
+        },
+        {
+          "chunk_id": "class8_part2_ch10_001",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+          "page_numbers": [
+            49,
+            50,
+            51
+          ],
+          "page_start": 49,
+          "page_end": 51
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 2.01,
+        "extraction": 36.59,
+        "total": 38.63
+      }
+    },
+    {
+      "id": "mix_07",
+      "type": "mixed",
+      "query": "element, compound ಮತ್ತು mixture ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ",
+      "found": true,
+      "citation_correct": true,
+      "verbatim_grounded": true,
+      "script_leaks": [],
+      "expected": {
+        "textbook": "8th Kannada Science Part 2",
+        "chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+        "pages": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "answer_text": "ಅಂತಹ ಧಾತುಗಳ ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಪರಮಾಣುಗಳು ಸಂಯೋಗಗೊಂಡು ಅಣು ಎಂದು ಕರೆಯಲ್ಪಡುವ.ಆ ಧಾತುವಿನ ಸ್ಥಿರ ಕಣವನ್ನು ರೂಪಿಸುತ್ತವೆ.\n9 ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಧಾತುಗಳು ಒಂದು ಸ್ಥಿರ ಅನುಪಾತದಲ್ಲಿ ರಾಸಾಯನಿಕವಾಗಿ ಸಂಯೋಜಿಸಿ ಉಂಟಾದ ವಸ್ತುಗಳನ್ನು: ಸಂಯುಕ್ತಗಳು ಎನ್ನುವರು.\nಈ ಸಂಯುಕ್ತಗಳು ಅವುಗಳ ಘಟಕ ಧಾತುಗಳಿಗಿ೦ತ ಭಿನ್ನವಾದ ಗುಣಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ.\nಮಿಶ್ರಣದಲ್ಲಿನ ಘಟಕಗಳು ರಾಸಾಯನಿಕವಾಗಿ ಪರಸ್ಪರ ಪ್ರತಿವರ್ತಿಸುವುದಿಲ್ಲ.\nಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು ನಮ್ಮ ಸುತ್ತಲೂ ಇವೆ.",
+      "formatted_citations": [
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು | ಪುಟಗಳು 15–17",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು | ಪುಟಗಳು 24–25",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು | ಪುಟಗಳು 7–9",
+        "8ನೇ ತರಗತಿ | 8th Kannada Science Part 2 | ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು | ಪುಟಗಳು 22–24"
+      ],
+      "citations": [
+        {
+          "chunk_id": "class8_part2_ch08_005",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+          "page_numbers": [
+            15,
+            16,
+            17
+          ],
+          "page_start": 15,
+          "page_end": 17
+        },
+        {
+          "chunk_id": "class8_part2_ch08_009",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+          "page_numbers": [
+            24,
+            25
+          ],
+          "page_start": 24,
+          "page_end": 25
+        },
+        {
+          "chunk_id": "class8_part2_ch08_001",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+          "page_numbers": [
+            7,
+            8,
+            9
+          ],
+          "page_start": 7,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class8_part2_ch08_008",
+          "class": "class8",
+          "subject": "Science",
+          "textbook": "8th Kannada Science Part 2",
+          "part": "2",
+          "chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+          "page_numbers": [
+            22,
+            23,
+            24
+          ],
+          "page_start": 22,
+          "page_end": 24
+        }
+      ],
+      "latency_ms": {
+        "retrieval": 6.32,
+        "extraction": 33.84,
+        "total": 40.33
+      }
+    },
+    {
+      "id": "neg_01",
+      "type": "out_of_scope",
+      "query": "Who won the 2024 IPL cricket championship?",
+      "found": false,
+      "rejected_correctly": true,
+      "answer_text": "ಈ ಪ್ರಶ್ನೆಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿ 6, 7 ಮತ್ತು 8ನೇ ತರಗತಿಯ ವಿಜ್ಞಾನ ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.",
+      "citations": [],
+      "latency_ms": {
+        "retrieval": 1.15,
+        "extraction": 0.0,
+        "total": 1.2
+      }
+    },
+    {
+      "id": "neg_02",
+      "type": "out_of_scope",
+      "query": "ಬಿರಿಯಾನಿ ಮಾಡುವ ವಿಧಾನವನ್ನು ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಸಿ",
+      "found": false,
+      "rejected_correctly": true,
+      "answer_text": "ಈ ಪ್ರಶ್ನೆಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿ 6, 7 ಮತ್ತು 8ನೇ ತರಗತಿಯ ವಿಜ್ಞಾನ ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.",
+      "citations": [],
+      "latency_ms": {
+        "retrieval": 1.89,
+        "extraction": 0.0,
+        "total": 1.94
+      }
+    },
+    {
+      "id": "neg_04",
+      "type": "out_of_scope",
+      "query": "ಕರ್ನಾಟಕದ ಮುಖ್ಯಮಂತ್ರಿ ಯಾರು ಮತ್ತು ವಿಧಾನಸೌಧ ಎಲ್ಲಿದೆ?",
+      "found": false,
+      "rejected_correctly": true,
+      "answer_text": "ಈ ಪ್ರಶ್ನೆಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿ 6, 7 ಮತ್ತು 8ನೇ ತರಗತಿಯ ವಿಜ್ಞಾನ ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.",
+      "citations": [],
+      "latency_ms": {
+        "retrieval": 0.89,
+        "extraction": 0.0,
+        "total": 0.91
+      }
+    },
+    {
+      "id": "neg_07",
+      "type": "out_of_scope",
+      "query": "Quadratic equation formula in algebra ಹೇಗೆ solve ಮಾಡುವುದು?",
+      "found": false,
+      "rejected_correctly": true,
+      "answer_text": "ಈ ಪ್ರಶ್ನೆಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿ 6, 7 ಮತ್ತು 8ನೇ ತರಗತಿಯ ವಿಜ್ಞಾನ ಪಠ್ಯಪುಸ್ತಕಗಳಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.",
+      "citations": [],
+      "latency_ms": {
+        "retrieval": 0.38,
+        "extraction": 0.0,
+        "total": 0.4
+      }
+    }
+  ]
+}

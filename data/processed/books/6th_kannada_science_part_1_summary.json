@@ -1,0 +1,158 @@
+{
+  "book_slug": "6th_kannada_science_part_1",
+  "textbook": "6th Kannada Science Part - 1",
+  "class": "class6",
+  "part": "1",
+  "source_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/ocr/6th_kannada_science_part_1/6th_kannada_science_part_1.jsonl",
+  "fingerprint": {
+    "source_size": 436891,
+    "source_mtime_ns": 1796492969614501387,
+    "pipeline_version": "1.0.0"
+  },
+  "toc_page": 16,
+  "input_pages": 144,
+  "processed_pages": 128,
+  "skipped_pages_count": 16,
+  "chunks_count": 43,
+  "min_chunk_words": 156,
+  "avg_chunk_words": 401.8,
+  "max_chunk_words": 528,
+  "skipped_pages": [
+    {
+      "page": 1,
+      "category": "cover_page",
+      "reason": "Textbook cover page (page 1)",
+      "kan_ratio": 0.6986,
+      "word_count": 33
+    },
+    {
+      "page": 2,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 2 < 16) with English/committee OCR text (kan_ratio=0.11)",
+      "kan_ratio": 0.1143,
+      "word_count": 384
+    },
+    {
+      "page": 3,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 3 < 16) with English/committee OCR text (kan_ratio=0.10)",
+      "kan_ratio": 0.1031,
+      "word_count": 267
+    },
+    {
+      "page": 4,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 4 < 16) with English/committee OCR text (kan_ratio=0.14)",
+      "kan_ratio": 0.136,
+      "word_count": 412
+    },
+    {
+      "page": 5,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 5 < 16) with English/committee OCR text (kan_ratio=0.11)",
+      "kan_ratio": 0.1074,
+      "word_count": 433
+    },
+    {
+      "page": 6,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 6 < 16) with English/committee OCR text (kan_ratio=0.15)",
+      "kan_ratio": 0.1473,
+      "word_count": 333
+    },
+    {
+      "page": 7,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 7 < 16) with English/committee OCR text (kan_ratio=0.10)",
+      "kan_ratio": 0.1028,
+      "word_count": 182
+    },
+    {
+      "page": 8,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 8 < 16) with English/committee OCR text (kan_ratio=0.11)",
+      "kan_ratio": 0.1051,
+      "word_count": 299
+    },
+    {
+      "page": 9,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 9 < 16) with English/committee OCR text (kan_ratio=0.11)",
+      "kan_ratio": 0.1064,
+      "word_count": 268
+    },
+    {
+      "page": 10,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 10 < 16) with English/committee OCR text (kan_ratio=0.10)",
+      "kan_ratio": 0.1045,
+      "word_count": 278
+    },
+    {
+      "page": 11,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 11 < 16) with English/committee OCR text (kan_ratio=0.10)",
+      "kan_ratio": 0.1034,
+      "word_count": 303
+    },
+    {
+      "page": 12,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 12 < 16) with English/committee OCR text (kan_ratio=0.14)",
+      "kan_ratio": 0.1399,
+      "word_count": 263
+    },
+    {
+      "page": 13,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 13 < 16)",
+      "kan_ratio": 0.9559,
+      "word_count": 225
+    },
+    {
+      "page": 14,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 14 < 16)",
+      "kan_ratio": 0.9672,
+      "word_count": 197
+    },
+    {
+      "page": 15,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 15 < 16)",
+      "kan_ratio": 0.8947,
+      "word_count": 152
+    },
+    {
+      "page": 16,
+      "category": "table_of_contents",
+      "reason": "Table of contents (ಪರಿವಿಡಿ / chapter index)",
+      "kan_ratio": 0.8985,
+      "word_count": 45
+    }
+  ],
+  "manual_review_pages": [
+    {
+      "page": 80,
+      "category": "science_content_short_or_mixed",
+      "reason": "Short or diagram/English-mixed lesson page (words=20, kan_ratio=0.90); kept and flagged",
+      "kan_ratio": 0.9,
+      "word_count": 20,
+      "chapter": "ಅಧ್ಯಾಯ 4: ಕಾಂತಗಳ ಅನ್ವೇಷಣೆ"
+    },
+    {
+      "page": 101,
+      "category": "science_content_short_or_mixed",
+      "reason": "Short or diagram/English-mixed lesson page (words=155, kan_ratio=0.68); kept and flagged",
+      "kan_ratio": 0.676,
+      "word_count": 155,
+      "chapter": "ಅಧ್ಯಾಯ 5: ಉದ್ದದ ಅಳತೆ ಮತ್ತು ಚಲನೆ"
+    }
+  ],
+  "uncertain_chapter_pages": [],
+  "warnings": [],
+  "output_files": {
+    "chunks_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/6th_kannada_science_part_1_chunks.jsonl",
+    "clean_txt": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/6th_kannada_science_part_1_clean.txt"
+  }
+}

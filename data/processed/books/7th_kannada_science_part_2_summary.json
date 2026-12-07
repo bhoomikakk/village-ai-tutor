@@ -1,0 +1,92 @@
+{
+  "book_slug": "7th_kannada_science_part_2",
+  "textbook": "7th Kannada Science Part - 2",
+  "class": "class7",
+  "part": "2",
+  "source_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/ocr/7th_kannada_science_part_2/7th_kannada_science_part_2.jsonl",
+  "fingerprint": {
+    "source_size": 513846,
+    "source_mtime_ns": 1796496129557469897,
+    "pipeline_version": "1.0.0"
+  },
+  "toc_page": 6,
+  "input_pages": 136,
+  "processed_pages": 127,
+  "skipped_pages_count": 9,
+  "chunks_count": 56,
+  "min_chunk_words": 124,
+  "avg_chunk_words": 391.4,
+  "max_chunk_words": 420,
+  "skipped_pages": [
+    {
+      "page": 1,
+      "category": "cover_page",
+      "reason": "Textbook cover page (page 1)",
+      "kan_ratio": 0.7312,
+      "word_count": 42
+    },
+    {
+      "page": 2,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 2 < 6)",
+      "kan_ratio": 0.9518,
+      "word_count": 336
+    },
+    {
+      "page": 3,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 3 < 6)",
+      "kan_ratio": 0.933,
+      "word_count": 172
+    },
+    {
+      "page": 4,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 4 < 6)",
+      "kan_ratio": 0.9344,
+      "word_count": 228
+    },
+    {
+      "page": 5,
+      "category": "prelim_english_garbled",
+      "reason": "Preliminary page before TOC (page 5 < 6) with English/committee OCR text (kan_ratio=0.06)",
+      "kan_ratio": 0.0646,
+      "word_count": 205
+    },
+    {
+      "page": 6,
+      "category": "table_of_contents",
+      "reason": "Table of contents (ಪರಿವಿಡಿ / chapter index)",
+      "kan_ratio": 0.8519,
+      "word_count": 44
+    },
+    {
+      "page": 134,
+      "category": "back_matter_non_lesson",
+      "reason": "End-of-book non-lesson back matter (Constitution / Cyber Safety poster, kan_ratio=0.26)",
+      "kan_ratio": 0.2571,
+      "word_count": 165
+    },
+    {
+      "page": 135,
+      "category": "back_matter_non_lesson",
+      "reason": "End-of-book non-lesson back matter (Constitution / Cyber Safety poster, kan_ratio=0.21)",
+      "kan_ratio": 0.2111,
+      "word_count": 438
+    },
+    {
+      "page": 136,
+      "category": "back_matter_non_lesson",
+      "reason": "End-of-book non-lesson back matter (Constitution / Cyber Safety poster, kan_ratio=0.20)",
+      "kan_ratio": 0.2047,
+      "word_count": 180
+    }
+  ],
+  "manual_review_pages": [],
+  "uncertain_chapter_pages": [],
+  "warnings": [],
+  "output_files": {
+    "chunks_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/7th_kannada_science_part_2_chunks.jsonl",
+    "clean_txt": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/7th_kannada_science_part_2_clean.txt"
+  }
+}

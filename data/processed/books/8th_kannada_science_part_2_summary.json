@@ -1,0 +1,71 @@
+{
+  "book_slug": "8th_kannada_science_part_2",
+  "textbook": "8th Kannada Science Part 2",
+  "class": "class8",
+  "part": "2",
+  "source_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/ocr/8th_kannada_science_part_2/8th_kannada_science_part_2.jsonl",
+  "fingerprint": {
+    "source_size": 626551,
+    "source_mtime_ns": 1796497438706296703,
+    "pipeline_version": "1.0.0"
+  },
+  "toc_page": 6,
+  "input_pages": 136,
+  "processed_pages": 130,
+  "skipped_pages_count": 6,
+  "chunks_count": 65,
+  "min_chunk_words": 260,
+  "avg_chunk_words": 411.6,
+  "max_chunk_words": 509,
+  "skipped_pages": [
+    {
+      "page": 1,
+      "category": "cover_page",
+      "reason": "Textbook cover page (page 1)",
+      "kan_ratio": 0.712,
+      "word_count": 48
+    },
+    {
+      "page": 2,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 2 < 6)",
+      "kan_ratio": 0.9625,
+      "word_count": 380
+    },
+    {
+      "page": 3,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 3 < 6)",
+      "kan_ratio": 0.9537,
+      "word_count": 266
+    },
+    {
+      "page": 4,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 4 < 6)",
+      "kan_ratio": 0.9272,
+      "word_count": 252
+    },
+    {
+      "page": 5,
+      "category": "prelim_kannada_admin",
+      "reason": "Preliminary Kannada foreword/committee/about-book page before TOC (page 5 < 6)",
+      "kan_ratio": 0.9416,
+      "word_count": 181
+    },
+    {
+      "page": 6,
+      "category": "table_of_contents",
+      "reason": "Table of contents (ಪರಿವಿಡಿ / chapter index)",
+      "kan_ratio": 0.8597,
+      "word_count": 78
+    }
+  ],
+  "manual_review_pages": [],
+  "uncertain_chapter_pages": [],
+  "warnings": [],
+  "output_files": {
+    "chunks_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/8th_kannada_science_part_2_chunks.jsonl",
+    "clean_txt": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/8th_kannada_science_part_2_clean.txt"
+  }
+}

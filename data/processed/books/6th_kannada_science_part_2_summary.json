@@ -1,0 +1,75 @@
+{
+  "book_slug": "6th_kannada_science_part_2",
+  "textbook": "6th Kannada Science Part - 2",
+  "class": "class6",
+  "part": "2",
+  "source_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/ocr/6th_kannada_science_part_2/6th_kannada_science_part_2.jsonl",
+  "fingerprint": {
+    "source_size": 440645,
+    "source_mtime_ns": 1796493768521472261,
+    "pipeline_version": "1.0.0"
+  },
+  "toc_page": 2,
+  "input_pages": 144,
+  "processed_pages": 141,
+  "skipped_pages_count": 3,
+  "chunks_count": 47,
+  "min_chunk_words": 165,
+  "avg_chunk_words": 406.5,
+  "max_chunk_words": 481,
+  "skipped_pages": [
+    {
+      "page": 1,
+      "category": "cover_page",
+      "reason": "Textbook cover page (page 1)",
+      "kan_ratio": 0.7,
+      "word_count": 33
+    },
+    {
+      "page": 2,
+      "category": "table_of_contents",
+      "reason": "Table of contents (ಪರಿವಿಡಿ / chapter index)",
+      "kan_ratio": 0.8844,
+      "word_count": 41
+    },
+    {
+      "page": 144,
+      "category": "empty_or_near_empty",
+      "reason": "Near-empty page (4 non-whitespace chars, 1 Kannada words)",
+      "kan_ratio": 0.25,
+      "word_count": 1
+    }
+  ],
+  "manual_review_pages": [
+    {
+      "page": 21,
+      "category": "science_content_short_or_mixed",
+      "reason": "Short or diagram/English-mixed lesson page (words=69, kan_ratio=0.69); kept and flagged",
+      "kan_ratio": 0.6915,
+      "word_count": 68,
+      "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ"
+    },
+    {
+      "page": 23,
+      "category": "science_content_short_or_mixed",
+      "reason": "Short or diagram/English-mixed lesson page (words=18, kan_ratio=0.84); kept and flagged",
+      "kan_ratio": 0.84,
+      "word_count": 18,
+      "chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ"
+    }
+  ],
+  "uncertain_chapter_pages": [
+    {
+      "page": 3,
+      "assigned_chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+      "warning": "Assigned first content page to Chapter 7 (no explicit chapter/section marker on page)"
+    }
+  ],
+  "warnings": [
+    "6th_kannada_science_part_2 page 3: Assigned first content page to Chapter 7 (no explicit chapter/section marker on page)"
+  ],
+  "output_files": {
+    "chunks_jsonl": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/6th_kannada_science_part_2_chunks.jsonl",
+    "clean_txt": "/home/bhoomikakk/projects/village-ai-tutor/data/processed/6th_kannada_science_part_2_clean.txt"
+  }
+}

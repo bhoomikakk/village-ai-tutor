@@ -1,0 +1,380 @@
+[
+  {
+    "id": "kn_c6_01",
+    "type": "kannada",
+    "query": "ತಾಯಿಬೇರು ಮತ್ತು ತಂತುಬೇರು ವ್ಯವಸ್ಥೆಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+    "expected_pages": [34, 35, 36, 37, 44, 45, 46, 47]
+  },
+  {
+    "id": "kn_c6_02",
+    "type": "kannada",
+    "query": "ಕೊಬ್ಬಿನ ಆಕರಗಳು ಮತ್ತು ಆಹಾರದಲ್ಲಿ ಪಿಷ್ಟವನ್ನು ಅಯೋಡಿನ್‌ ಮೂಲಕ ಹೇಗೆ ಪರೀಕ್ಷಿಸುತ್ತಾರೆ?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 3: ಮನದುಂಬಿದ ಊಟ : ಸ್ವಸ್ಥ ಶರೀರಕ್ಕೆ ಸೋಪಾನ",
+    "expected_pages": [57, 58, 59, 60, 61, 62, 63, 64]
+  },
+  {
+    "id": "kn_c6_03",
+    "type": "kannada",
+    "query": "ಲೋಡ್‌ಸ್ಟೋನ್‌ ಮತ್ತು ದಿಕ್ಸೂಚಿ ಕಾಂತಗಳ ಅನ್ವೇಷಣೆ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 4: ಕಾಂತಗಳ ಅನ್ವೇಷಣೆ",
+    "expected_pages": [79, 80, 81, 82]
+  },
+  {
+    "id": "kn_c6_04",
+    "type": "kannada",
+    "query": "ಉದ್ದದ ಅಳತೆಗೆ ಪ್ರಮಾಣಿತ ಏಕಮಾನಗಳ ಪದ್ಧತಿ ಏಕೆ ಅಗತ್ಯವಾಯಿತು?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 5: ಉದ್ದದ ಅಳತೆ ಮತ್ತು ಚಲನೆ",
+    "expected_pages": [97, 98, 99, 100, 101, 102, 103]
+  },
+  {
+    "id": "kn_c6_05",
+    "type": "kannada",
+    "query": "ವೈದ್ಯಕೀಯ ತಾಪಮಾಪಕದಲ್ಲಿ ಸೆಲ್ಸಿಯಸ್‌ ಮಾಪನವನ್ನು ಹೇಗೆ ಬಳಸುತ್ತಾರೆ?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+    "expected_pages": [3, 4, 5, 6, 7, 8]
+  },
+  {
+    "id": "kn_c6_06",
+    "type": "kannada",
+    "query": "ನೀರಿನ ಆವಿಯಾಗುವಿಕೆ ಮತ್ತು ಮಳೆ ಹೇಗೆ ಉಂಟಾಗುತ್ತದೆ?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 8: ನೀರಿನ ಸ್ಥಿತಿಗಳ ಮೂಲಕ ಒಂದು ಪಯಣ",
+    "expected_pages": [40, 41, 42, 43, 44, 45, 46]
+  },
+  {
+    "id": "kn_c6_07",
+    "type": "kannada",
+    "query": "ಮಿಶ್ರಣದಿಂದ ಕರಗದ ಘಟಕಗಳನ್ನು ಸೋಸುವಿಕೆಯ ಮೂಲಕ ಹೇಗೆ ಬೇರ್ಪಡಿಸಬಹುದು?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 9: ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ಬೇರ್ಪಡಿಸುವಿಕೆಯ ವಿಧಾನಗಳು",
+    "expected_pages": [52, 53, 54, 55, 56, 57, 58]
+  },
+  {
+    "id": "kn_c6_08",
+    "type": "kannada",
+    "query": "ಕೀಟಾಹಾರಿ ಸಸ್ಯವಾದ ಡ್ರೊಸೆರಾ ಕೀಟಗಳನ್ನು ಹೇಗೆ ಸೆರೆಹಿಡಿಯುತ್ತದೆ?",
+    "class_filter": "class6",
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಜೀವಿಗಳು: ಅವುಗಳ ಗುಣಗಳ ಅನ್ವೇಷಣೆ",
+    "expected_pages": [68, 69, 70, 71, 72]
+  },
+  {
+    "id": "kn_c7_01",
+    "type": "kannada",
+    "query": "ನೀಲಿ ಮತ್ತು ಕೆಂಪು ಲಿಟ್ಮಸ್‌ ಕಾಗದ ಬಳಸಿ ಆಮ್ಲೀಯ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲೀಯ ವಸ್ತುಗಳನ್ನು ಹೇಗೆ ಗುರುತಿಸಬಹುದು?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+    "expected_pages": [26, 27, 28, 29, 30]
+  },
+  {
+    "id": "kn_c7_02",
+    "type": "kannada",
+    "query": "ಲೋಹಗಳ ಕುಟ್ಯತೆ ಮತ್ತು ಬಿಧುರತೆ ಗುಣಗಳು ಎಂದರೇನು?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+    "expected_pages": [67, 68, 69, 70, 71, 72]
+  },
+  {
+    "id": "kn_c7_03",
+    "type": "kannada",
+    "query": "ಭೌತ ಬದಲಾವಣೆಗಳು ಎಂದರೇನು? ಉದಾಹರಣೆ ಕೊಡಿ",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 5: ನಮ್ಮ ಸುತ್ತಲಿನ ಬದಲಾವಣೆಗಳು: ಭೌತ ಮತ್ತು ರಾಸಾಯನಿಕ",
+    "expected_pages": [90, 91, 92, 93, 94]
+  },
+  {
+    "id": "kn_c7_04",
+    "type": "kannada",
+    "query": "ಹದಿಹರೆಯ ಹಂತದಲ್ಲಿ ದೇಹದಲ್ಲಿ ಯಾವ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬದಲಾವಣೆಗಳು ಕಂಡುಬರುತ್ತವೆ?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 6: ಹದಿಹರೆಯ: ಬೆಳವಣಿಗೆ ಮತ್ತು ಬದಲಾವಣೆಯ ಒಂದು ಹಂತ",
+    "expected_pages": [106, 107, 108, 109, 110, 111]
+  },
+  {
+    "id": "kn_c7_05",
+    "type": "kannada",
+    "query": "ನೀರಿನಲ್ಲಿ ಸಂವಹನ ಪ್ರಕ್ರಿಯೆಯಿಂದ ಉಷ್ಣ ವರ್ಗಾವಣೆ ಹೇಗೆ ನಡೆಯುತ್ತದೆ?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 7: ನಿಸರ್ಗದಲ್ಲಿ ಉಷ್ಣ ವರ್ಗಾವಣೆ",
+    "expected_pages": [11, 12, 13, 14, 15]
+  },
+  {
+    "id": "kn_c7_06",
+    "type": "kannada",
+    "query": "ಜಠರರಸವು ಪ್ರೋಟೀನ್‌ಗಳನ್ನು ಹೇಗೆ ಜೀರ್ಣಿಸುತ್ತದೆ?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 9: ಪ್ರಾಣಿಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+    "expected_pages": [51, 52, 53, 54]
+  },
+  {
+    "id": "kn_c7_07",
+    "type": "kannada",
+    "query": "ಸಸ್ಯಗಳಲ್ಲಿ ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಮತ್ತು ಕ್ಲೋರೋಫಿಲ್‌ ಪಾತ್ರ ಏನು?",
+    "class_filter": "class7",
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+    "expected_pages": [72, 73, 74, 75, 76, 77, 78, 79]
+  },
+  {
+    "id": "kn_c8_01",
+    "type": "kannada",
+    "query": "ಸೂಕ್ಷ್ಮದರ್ಶಕದ ಅಡಿಯಲ್ಲಿ ಜೀವಕೋಶಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಮೆಥಿಲೀನ್‌ ನೀಲಿ ರಂಗನ್ನು ಏಕೆ ಸೇರಿಸುತ್ತಾರೆ?",
+    "class_filter": "class8",
+    "expected_textbook": "8th Kannada Science Part 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ಅಗೋಚರ ಜೀವ ಜಗತ್ತು: ನಮ್ಮ ಬರಿಗಣ್ಣಿನ ಆಚೆ",
+    "expected_pages": [28, 29]
+  },
+  {
+    "id": "kn_c8_02",
+    "type": "kannada",
+    "query": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಮತ್ತು ವೈರಸ್‌ಗಳಂತಹ ರೋಗಕಾರಕಗಳಿಂದ ಯಾವ ರೋಗಗಳು ಉಂಟಾಗುತ್ತವೆ?",
+    "class_filter": "class8",
+    "expected_textbook": "8th Kannada Science Part 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 3: ಆರೋಗ್ಯ: ಅನನ್ಯ ನಿಧಿ",
+    "expected_pages": [52, 53, 54, 55, 56]
+  },
+  {
+    "id": "kn_c8_03",
+    "type": "kannada",
+    "query": "ಒತ್ತಡದ ಏಕಮಾನ ಪ್ಯಾಸ್ಕಲ್‌ ಮತ್ತು ನ್ಯೂಟನ್‌ ಎಂದರೇನು?",
+    "class_filter": "class8",
+    "expected_textbook": "8th Kannada Science Part 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 6: ಒತ್ತಡ, ಮಾರುತಗಳು, ಬಿರುಗಾಳಿಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು",
+    "expected_pages": [107, 108, 109, 110, 113, 114, 115]
+  },
+  {
+    "id": "kn_c8_04",
+    "type": "kannada",
+    "query": "ಪೀನ ದರ್ಪಣದ ಪ್ರತಿಫಲಿಸುವ ಮೇಲ್ಮೈ ಹೇಗಿರುತ್ತದೆ?",
+    "class_filter": "class8",
+    "expected_textbook": "8th Kannada Science Part 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+    "expected_pages": [49, 50, 51, 52, 53]
+  },
+  {
+    "id": "kn_c8_05",
+    "type": "kannada",
+    "query": "ಅಮಾವಾಸ್ಯೆ ಮತ್ತು ಹುಣ್ಣಿಮೆಯ ನಡುವೆ ಚಂದ್ರನ ಹಂತಗಳು ಹೇಗೆ ಬದಲಾಗುತ್ತವೆ?",
+    "class_filter": "class8",
+    "expected_textbook": "8th Kannada Science Part 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 11: ಬಾನಂಗಳದ ಗಡಿಯಾರ",
+    "expected_pages": [71, 72, 73, 74]
+  },
+  {
+    "id": "en_01",
+    "type": "english",
+    "query": "Explain photosynthesis and chlorophyll in plants",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+    "expected_pages": [72, 73, 74, 75, 76, 77, 78, 79]
+  },
+  {
+    "id": "en_02",
+    "type": "english",
+    "query": "What is malleability and brittleness of metals?",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 4: ಲೋಹಗಳು ಮತ್ತು ಅಲೋಹಗಳ ಜಗತ್ತು",
+    "expected_pages": [67, 68, 69, 70, 71, 72]
+  },
+  {
+    "id": "en_03",
+    "type": "english",
+    "query": "How do acid and base react with litmus paper?",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+    "expected_pages": [26, 27, 28, 29, 30]
+  },
+  {
+    "id": "en_04",
+    "type": "english",
+    "query": "What is a thermometer and how is temperature measured?",
+    "class_filter": null,
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+    "expected_pages": [3, 4, 5, 6, 7, 8]
+  },
+  {
+    "id": "en_05",
+    "type": "english",
+    "query": "Explain taproot and fibrous root systems in plants",
+    "class_filter": null,
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ಜೀವಜಗತ್ತಿನಲ್ಲಿ ವೈವಿಧ್ಯತೆ",
+    "expected_pages": [34, 35, 36, 37, 44, 45, 46, 47]
+  },
+  {
+    "id": "en_06",
+    "type": "english",
+    "query": "What is heat transfer by convection and radiation?",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 7: ನಿಸರ್ಗದಲ್ಲಿ ಉಷ್ಣ ವರ್ಗಾವಣೆ",
+    "expected_pages": [11, 12, 13, 16, 17, 18]
+  },
+  {
+    "id": "en_07",
+    "type": "english",
+    "query": "What are solute, solvent, and solution?",
+    "class_filter": null,
+    "expected_textbook": "8th Kannada Science Part 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 9: ದ್ರಾವ್ಯ, ದ್ರಾವಕ ಮತ್ತು ದ್ರಾವಣಗಳ ಅದ್ಭುತ ಜಗತ್ತು",
+    "expected_pages": [29, 30, 31, 32, 33]
+  },
+  {
+    "id": "en_08",
+    "type": "english",
+    "query": "What is friction force?",
+    "class_filter": null,
+    "expected_textbook": "8th Kannada Science Part 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 5: ಬಲಗಳನ್ನು ಅನ್ವೇಷಿಸುವುದು",
+    "expected_pages": [88, 89, 90, 91, 92]
+  },
+  {
+    "id": "mix_01",
+    "type": "mixed",
+    "query": "photosynthesis ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಆಹಾರವನ್ನು ಹೇಗೆ ತಯಾರಿಸುತ್ತವೆ?",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಸಸ್ಯಗಳಲ್ಲಿ ಜೀವ ಕ್ರಿಯೆಗಳು",
+    "expected_pages": [74, 75, 76, 77, 78, 79]
+  },
+  {
+    "id": "mix_02",
+    "type": "mixed",
+    "query": "thermometer ಬಳಸಿ ದೇಹದ ತಾಪವನ್ನು ಹೇಗೆ ಅಳೆಯುತ್ತಾರೆ?",
+    "class_filter": null,
+    "expected_textbook": "6th Kannada Science Part - 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 7: ತಾಪ ಮತ್ತು ಅದರ ಮಾಪನ",
+    "expected_pages": [3, 4, 5, 6, 7, 8]
+  },
+  {
+    "id": "mix_03",
+    "type": "mixed",
+    "query": "acid ಮತ್ತು base ಪರೀಕ್ಷೆಗೆ litmus ಕಾಗದ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+    "class_filter": null,
+    "expected_textbook": "7th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 2: ವಸ್ತುಗಳ ಅನ್ವೇಷಣೆ: ಆಮ್ಲೀಯ, ಪ್ರತ್ಯಾಮ್ಲೀಯ ಮತ್ತು ತಟಸ್ಥ",
+    "expected_pages": [26, 27, 28, 29, 30]
+  },
+  {
+    "id": "mix_04",
+    "type": "mixed",
+    "query": "convex mirror ಮತ್ತು concave mirror ಎಂದರೇನು?",
+    "class_filter": null,
+    "expected_textbook": "8th Kannada Science Part 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 10: ಬೆಳಕು - ದರ್ಪಣಗಳು ಮತ್ತು ಮಸೂರಗಳು",
+    "expected_pages": [49, 50, 51, 52, 53]
+  },
+  {
+    "id": "mix_05",
+    "type": "mixed",
+    "query": "magnet ನ ಉತ್ತರ ಮತ್ತು ದಕ್ಷಿಣ poles ಬಗ್ಗೆ ತಿಳಿಸಿ",
+    "class_filter": null,
+    "expected_textbook": "6th Kannada Science Part - 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 4: ಕಾಂತಗಳ ಅನ್ವೇಷಣೆ",
+    "expected_pages": [79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91]
+  },
+  {
+    "id": "mix_06",
+    "type": "mixed",
+    "query": "bacteria ಮತ್ತು virus ಗಳಿಂದ ಬರುವ ರೋಗಗಳು ಮತ್ತು vaccine ಬಗ್ಗೆ ಹೇಳಿ",
+    "class_filter": null,
+    "expected_textbook": "8th Kannada Science Part 1",
+    "expected_chapter": "ಅಧ್ಯಾಯ 3: ಆರೋಗ್ಯ: ಅನನ್ಯ ನಿಧಿ",
+    "expected_pages": [52, 53, 54, 55, 56]
+  },
+  {
+    "id": "mix_07",
+    "type": "mixed",
+    "query": "element, compound ಮತ್ತು mixture ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಸಿ",
+    "class_filter": null,
+    "expected_textbook": "8th Kannada Science Part 2",
+    "expected_chapter": "ಅಧ್ಯಾಯ 8: ದ್ರವ್ಯದ ಸ್ವಭಾವ: ಧಾತುಗಳು, ಸಂಯುಕ್ತಗಳು ಮತ್ತು ಮಿಶ್ರಣಗಳು",
+    "expected_pages": [7, 8, 9, 10, 11, 12, 13, 14]
+  },
+  {
+    "id": "neg_01",
+    "type": "out_of_scope",
+    "query": "Who won the 2024 IPL cricket championship?",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_02",
+    "type": "out_of_scope",
+    "query": "ಬಿರಿಯಾನಿ ಮಾಡುವ ವಿಧಾನವನ್ನು ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಸಿ",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_03",
+    "type": "out_of_scope",
+    "query": "Write a Python Flask REST API with JWT authentication",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_04",
+    "type": "out_of_scope",
+    "query": "ಕರ್ನಾಟಕದ ಮುಖ್ಯಮಂತ್ರಿ ಯಾರು ಮತ್ತು ವಿಧಾನಸೌಧ ಎಲ್ಲಿದೆ?",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_05",
+    "type": "out_of_scope",
+    "query": "Explain Newton's theory of relativity and quantum entanglement",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_06",
+    "type": "out_of_scope",
+    "query": "ಚಲನಚಿತ್ರ ಟಿಕೆಟ್ ಬೆಲೆ ಮತ್ತು ಬಸ್ ಟೈಮಿಂಗ್ ಹೇಳಿ",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  },
+  {
+    "id": "neg_07",
+    "type": "out_of_scope",
+    "query": "Quadratic equation formula in algebra ಹೇಗೆ solve ಮಾಡುವುದು?",
+    "class_filter": null,
+    "expected_textbook": null,
+    "expected_chapter": null,
+    "expected_pages": []
+  }
+]

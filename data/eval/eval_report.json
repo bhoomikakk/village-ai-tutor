@@ -1,0 +1,129 @@
+{
+  "eval_file": "/home/bhoomikakk/projects/village-ai-tutor/data/eval/retrieval_eval.json",
+  "db_path": "/home/bhoomikakk/projects/village-ai-tutor/data/retrieval/textbook_index.db",
+  "calibrate_mode": false,
+  "min_score_threshold": 6.0,
+  "total_questions": 42,
+  "positive_questions": 35,
+  "negative_questions": 7,
+  "metrics": {
+    "hit_at_1": 0.7143,
+    "hit_at_3": 0.9714,
+    "hit_at_5": 1.0,
+    "hit_counts": {
+      "hit1": 25,
+      "hit3": 34,
+      "hit5": 35,
+      "total": 35
+    },
+    "mrr": 0.8357,
+    "negative_rejection_rate": 1.0,
+    "negative_rejected_count": "7/7"
+  },
+  "by_query_type": {
+    "kannada": {
+      "total": 20,
+      "hit1": 14,
+      "hit3": 20,
+      "hit5": 20,
+      "hit1_rate": 0.7,
+      "hit3_rate": 1.0,
+      "hit5_rate": 1.0
+    },
+    "english": {
+      "total": 8,
+      "hit1": 7,
+      "hit3": 8,
+      "hit5": 8,
+      "hit1_rate": 0.875,
+      "hit3_rate": 1.0,
+      "hit5_rate": 1.0
+    },
+    "mixed": {
+      "total": 7,
+      "hit1": 4,
+      "hit3": 6,
+      "hit5": 7,
+      "hit1_rate": 0.5714,
+      "hit3_rate": 0.8571,
+      "hit5_rate": 1.0
+    }
+  },
+  "latency_ms": {
+    "avg": 3.08,
+    "p95": 6.03,
+    "max": 7.05
+  },
+  "memory_mb": {
+    "VmHWM": 21.48,
+    "VmRSS": 21.45
+  },
+  "positive_score_range": {
+    "min": 8.55,
+    "max": 11.25
+  },
+  "negative_score_range": {
+    "min": 0.0,
+    "max": 4.9984
+  },
+  "missed_positive_cases": [],
+  "negative_details": [
+    {
+      "id": "neg_01",
+      "query": "Who won the 2024 IPL cricket championship?",
+      "found": false,
+      "top_score": 0.0,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_02",
+      "query": "ಬಿರಿಯಾನಿ ಮಾಡುವ ವಿಧಾನವನ್ನು ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಸಿ",
+      "found": false,
+      "top_score": 3.5287,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_03",
+      "query": "Write a Python Flask REST API with JWT authentication",
+      "found": false,
+      "top_score": 0.0,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_04",
+      "query": "ಕರ್ನಾಟಕದ ಮುಖ್ಯಮಂತ್ರಿ ಯಾರು ಮತ್ತು ವಿಧಾನಸೌಧ ಎಲ್ಲಿದೆ?",
+      "found": false,
+      "top_score": 4.9984,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_05",
+      "query": "Explain Newton's theory of relativity and quantum entanglement",
+      "found": false,
+      "top_score": 0.0,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_06",
+      "query": "ಚಲನಚಿತ್ರ ಟಿಕೆಟ್ ಬೆಲೆ ಮತ್ತು ಬಸ್ ಟೈಮಿಂಗ್ ಹೇಳಿ",
+      "found": false,
+      "top_score": 3.5447,
+      "top_chunk": null,
+      "matched_terms": []
+    },
+    {
+      "id": "neg_07",
+      "query": "Quadratic equation formula in algebra ಹೇಗೆ solve ಮಾಡುವುದು?",
+      "found": false,
+      "top_score": 0.0,
+      "top_chunk": null,
+      "matched_terms": []
+    }
+  ],
+  "false_positives": []
+}

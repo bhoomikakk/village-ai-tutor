@@ -1,0 +1,45 @@
+{
+  "llama_server_path": "/home/bhoomikakk/projects/village-ai-tutor/tools/llama.cpp/llama-b13024/llama-server",
+  "model_path": "/home/bhoomikakk/projects/village-ai-tutor/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_size_bytes": 491400032,
+  "model_size_mib": 468.64,
+  "threads": 2,
+  "parallel_slots": 1,
+  "context_size": 2048,
+  "model_load_sec": 1.549,
+  "ram_after_load_mb": {
+    "VmHWM": 595.25,
+    "VmRSS": 595.25
+  },
+  "ram_after_inference_mb": {
+    "VmHWM": 644.05,
+    "VmRSS": 644.05
+  },
+  "direct_kannada_test": {
+    "response": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎರಡು ಸರಳ ಕನ್ನಡ ವಾಕ್ಯಗಳಲ್ಲಿ ತಿಳಿಸಿ:\n\n1. ನೀವು 6-8ನೇ ತರಗತಿ ವಿಜ್ಞಾನ ಶಿಕ್ಷಕರು.\n2. ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಸಂಕ್",
+    "ttft_sec": 3.397,
+    "total_sec": 11.173,
+    "prompt_tokens": 196,
+    "generated_tokens": 150,
+    "prompt_tok_per_sec": 57.74,
+    "generation_tok_per_sec": 19.16
+  },
+  "grounded_kannada_test": {
+    "response": "ಪಿಷ್ಟ ಹಸಿರು ಎಲೆಗಳಲ್ಲಿ ಕ್ಲೋರೋಫಿಲ್‌ ಎಂಬ ಹಸಿರು ವರ್ಣದ್ರವ್ಯವಿದೆ.",
+    "ttft_sec": 8.688,
+    "total_sec": 12.88,
+    "prompt_tokens": 492,
+    "generated_tokens": 85,
+    "prompt_tok_per_sec": 56.68,
+    "generation_tok_per_sec": 20.04
+  },
+  "grounded_english_system_test": {
+    "response": "ఈ ಪ್ರಕ್ರಿಯೆಯನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎನ್ನುತ್ತಾರೆ.",
+    "ttft_sec": 5.276,
+    "total_sec": 8.361,
+    "prompt_tokens": 375,
+    "generated_tokens": 66,
+    "prompt_tok_per_sec": 71.23,
+    "generation_tok_per_sec": 21.07
+  }
+}
